@@ -1123,5 +1123,17 @@
     "voidenVersion": ">=2.5.0",
     "icon": "Database",
     "bundled": false
+  },
+  {
+    "type": "community",
+    "id": "voiden-sse",
+    "repo": "JaspritSingh1/voiden-sse",
+    "name": "Server-Sent Events",
+    "description": "Stream Server-Sent Events live from a REST request: add an Accept: text/event-stream header (or type /sse) and watch events arrive in a timeline with types, timestamps and pretty-printed JSON, plus pause, search, filters, export and reconnect",
+    "author": "JaspritSingh1",
+    "version": "0.1.0",
+    "voidenVersion": ">=2.4.0",
+    "icon": "Radio",
+    "bundled": false
   }
 ]
