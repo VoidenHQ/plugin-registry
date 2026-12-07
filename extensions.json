@@ -1123,5 +1123,17 @@
     "voidenVersion": ">=2.5.0",
     "icon": "Database",
     "bundled": false
+  },
+  {
+    "type": "community",
+    "id": "voiden-sse",
+    "repo": "JaspritSingh1/voiden-sse",
+    "name": "SSE & LLM Streams",
+    "description": "Watch Server-Sent Events and LLM answers stream live from a REST request (OpenAI-compatible, Anthropic, Gemini, Meta, etc.), with token and timing metrics, an event timeline, search and filters, stream.* assertions, export and reconnect",
+    "author": "JaspritSingh1",
+    "version": "0.2.0",
+    "voidenVersion": ">=2.4.0",
+    "icon": "Radio",
+    "bundled": false
   }
 ]
