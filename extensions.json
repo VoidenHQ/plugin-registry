@@ -624,7 +624,7 @@
       "voiden.variables.get/set for Voiden runtime variable access",
       "Request body should be string payload (stringify JSON/object values before sending)",
       "voiden.log() for script output logging",
-      "voiden.assert(condition, message) for script-based assertions",
+      "voiden.assert(actual, operator, expected, message) for script-based assertions",
       "voiden.cancel() to cancel request from pre-script",
       "CodeMirror JavaScript editor with syntax highlighting"
     ],
@@ -788,6 +788,53 @@
       "Export results to styled Excel report with per-file sheets, assertion breakdowns, and pass/fail percentages"
     ],
     "voidenVersion": ">=2.2.0",
+    "mainProcess": false
+  },
+  {
+    "type": "core",
+    "id": "voiden-load-test",
+    "repo": "VoidenHQ/plugin-voiden-load-test",
+    "hasRunner": false,
+    "name": "Voiden Load Test",
+    "description": "Load test any request from its .void file: virtual users, ramp-up, thresholds, live charts and a k6 export",
+    "version": "0.1.0",
+    "author": "Voiden Team",
+    "priority": 36,
+    "bundled": true,
+    "capabilities": {
+      "blocks": {
+        "owns": [
+          "load-test"
+        ],
+        "allowExtensions": false
+      },
+      "slashCommands": {
+        "groups": [
+          {
+            "name": "Load Test",
+            "commands": [
+              "Load Test"
+            ]
+          }
+        ]
+      },
+      "sidebar": {
+        "tabs": []
+      }
+    },
+    "features": [
+      "Load test the request in the same section without redefining it",
+      "Journeys: pick requests from any .void file in the project and run them in order for each virtual user, with a wait after each step",
+      "Values a step captures are kept per virtual user and fill {{process.*}} in later steps",
+      "Virtual users with linear ramp-up, duration and random think time",
+      "Light, medium and heavy load profiles",
+      "Thresholds on p50/p90/p95/p99/avg/max latency, error rate and throughput decide pass or fail",
+      "Live throughput, users and p50/p95/p99 latency charts in the response panel",
+      "Per-step results, journey counts, status codes, success/failure counts and plain-language findings",
+      "Safety controls: per-host authorization, capped users and duration, automatic stop on high error rate or latency, Stop button",
+      "Markdown report and k6 script export, journeys included"
+    ],
+    "voidenVersion": ">=2.5.1",
     "mainProcess": false
   },
   {
