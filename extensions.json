@@ -120,7 +120,7 @@
     "runnerAsset": "voiden-mcp-client-runner.js",
     "name": "Voiden MCP Client",
     "description": "Connect to an MCP (Model Context Protocol) server over HTTP — remote or local — and run a single operation against it — list/call tools, list/read resources, list/get prompts — the same way .void files already test REST and GraphQL requests.",
-    "version": "0.1.8",
+    "version": "0.2.0",
     "author": "Voiden Team",
     "priority": 21,
     "bundled": true,
@@ -166,7 +166,7 @@
       "Reuses existing Auth block for HTTP-transport authentication",
       "Reuses existing assertions-table against MCP responses"
     ],
-    "voidenVersion": ">=2.3.0",
+    "voidenVersion": ">=2.5.1",
     "mainProcess": true
   },
   {
@@ -177,7 +177,7 @@
     "runnerAsset": "voiden-mcp-tool-runner.js",
     "name": "Voiden Tool",
     "description": "Mark an existing request as a named, typed capability an AI agent can call directly — instead of only the four generic run/list/write tools every project gets by default.",
-    "version": "0.1.5",
+    "version": "0.2.0",
     "author": "Voiden Team",
     "priority": 22,
     "bundled": true,
@@ -308,7 +308,7 @@
     "runnerAsset": "simple-assertions-runner.js",
     "name": "Simple Assertions",
     "description": "Add simple assertion testing to your HTTP requests with an easy-to-use table interface",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author": "Voiden Team",
     "priority": 20,
     "bundled": true,
@@ -574,7 +574,7 @@
     "runnerAsset": "voiden-scripting-runner.js",
     "name": "Voiden Scripting",
     "description": "Pre-request and post-response JavaScript scripting for API requests with vd API access",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "author": "Voiden Team",
     "priority": 25,
     "bundled": true,
@@ -797,7 +797,7 @@
   {
     "type": "core",
     "id": "voiden-load-test",
-    "repo": "davinderghatore/plugin-voiden-load-test",
+    "repo": "VoidenHQ/plugin-voiden-load-test",
     "hasRunner": false,
     "name": "Voiden Load Test",
     "description": "Load test any request from its .void file: virtual users, ramp-up, thresholds, live charts and a k6 export",
