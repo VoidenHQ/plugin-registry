@@ -1198,5 +1198,17 @@
     "voidenVersion": ">=2.4.0",
     "icon": "Radio",
     "bundled": false
+  },
+  {
+    "type": "community",
+    "id": "voiden-claude-mem",
+    "repo": "ajsai47/voiden-claude-mem",
+    "name": "Claude-Mem",
+    "description": "Opt-in, disabled-by-default, read-only cross-session memory recall for Voiden workspaces via a local Claude-Mem worker (:37777), with 3-step progressive disclosure, project isolation, and secret redaction",
+    "author": "AJ Green",
+    "version": "0.1.0",
+    "voidenVersion": ">=2.2.0",
+    "icon": "Brain",
+    "bundled": false
   }
 ]
